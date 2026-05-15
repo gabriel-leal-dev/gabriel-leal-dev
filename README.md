@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👨‍💻 Gabriel Leal
 
-<!--
-**gabriel-leal-dev/gabriel-leal-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor em aprendizado focado em desenvolvimento full-stack.
 
-Here are some ideas to get you started:
+Atualmente estudando e praticando:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React
+- Node.js
+- Express
+- MySQL
+- JavaScript
+- Git & GitHub
+
+## 🚀 Atualmente
+
+Participo do desenvolvimento de um sistema ERP/web para aprendizado prático de desenvolvimento full-stack.
+
+Tenho estudado principalmente:
+
+- CRUDs
+- APIs REST
+- integração frontend/backend
+- autenticação
+- banco de dados
+- React + Ant Design
+
+## 📚 Objetivo
+
+Evoluir constantemente através de projetos reais e prática diária.
